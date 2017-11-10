@@ -7,5 +7,8 @@ Let's see, how to start quickly using Angular with OAuth2.
 This demo expects that you have an InterSystems Caché, version 2017.1 and later, with OAuth2 authorization server set up.
 The data (resource) server can be any server, ideally Caché, but any server that is capable communicating via REST is ok.
 ## The client side
+For a client code, I used a nice Daily Deals application from [Auth0 blog](https://auth0.com/blog/angular-2-authentication/) -  as it provides nice environment to demonstrate basic principles of developing Angular applications, even for beginners.
 ## The OAuth2 library
+The best authorization library turned out to be  Manfred Steyer's [angular-oauth2-oidc](https://www.npmjs.com/package/angular-oauth2-oidc)
+ 
 ## The data (resource) server 
