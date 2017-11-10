@@ -1,0 +1,11 @@
+# Welcome to the cache-auth-demo-2 wiki!
+## What is this demo about?
+The purpose of this simple Angular project is to demonstrate, in a very condensed form, how one can create state-of-art client applications that connect to Caché database. There are many ways, how to enforce security when retrieving data from database. But which one is the best? Shall one develop their own, proprietary solution, or shall they pick one of standard solutions?
+This project is about a standard solution. In the world of modern, disconnected, distributed web based applications, the OAuth2 and OpenID standars play key role when securing communication between client devices and servers that provide data to those clients.  
+Let's see, how to start quickly using Angular with OAuth2.
+## Prerequisites
+This demo expects that you have an InterSystems Caché, version 2017.1 and later, with OAuth2 authorization server set up.
+The data (resource) server can be any server, ideally Caché, but any server that is capable communicating via REST is ok.
+## The client side
+## The OAuth2 library
+## The data (resource) server 
