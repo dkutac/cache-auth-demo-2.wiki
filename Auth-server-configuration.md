@@ -21,3 +21,4 @@ JWT settings
 ![JWT client](images/Capture3_1.PNG)
 here is the full URL for retrieving JWKS as it is not clearly visible in the screenshot: _https://desktop-mcrlqhd/cache/oauth2/jwks_
 
+**Please make sure you use proper address in all URLs!**
